@@ -1,0 +1,175 @@
+<!DOCTYPE html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Toyota Drive | Современные автомобили</title>
+    <meta
+      name="description"
+      content="Рекламный лендинг автомобилей Toyota: стиль, технологии и надежность."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <div class="bg-blur blur-1"></div>
+    <div class="bg-blur blur-2"></div>
+
+    <header class="topbar">
+      <div class="container topbar__inner">
+        <div class="logo">TOYOTA DRIVE</div>
+        <nav class="nav">
+          <a href="#models">Модели</a>
+          <a href="#advantages">Преимущества</a>
+          <a href="#offer">Предложение</a>
+        </nav>
+        <a href="#offer" class="btn btn--small">Тест-драйв</a>
+      </div>
+    </header>
+
+    <main>
+      <section class="hero reveal">
+        <div class="container hero__grid">
+          <div class="hero__text">
+            <p class="eyebrow">Новая рекламная кампания</p>
+            <h1>Toyota. Движение, которое вдохновляет.</h1>
+            <p class="hero__description">
+              Откройте для себя автомобили Toyota нового поколения: динамика,
+              безопасность и интеллект в идеальном балансе.
+            </p>
+            <div class="hero__actions">
+              <a href="#models" class="btn">Смотреть модели</a>
+              <button class="btn btn--ghost" id="playVideoBtn">
+                Смотреть ролик
+              </button>
+            </div>
+            <div class="hero__stats">
+              <div>
+                <strong>+15%</strong>
+                <span>экономичнее расход</span>
+              </div>
+              <div>
+                <strong>5★</strong>
+                <span>рейтинг безопасности</span>
+              </div>
+              <div>
+                <strong>10 лет</strong>
+                <span>надежной службы</span>
+              </div>
+            </div>
+          </div>
+          <div class="hero__visual">
+            <div class="car-card float">
+              <span class="car-tag">2026</span>
+              <h3>Toyota Camry Hybrid</h3>
+              <p>Комфорт бизнес-класса + интеллектуальная гибридная система.</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="models" class="section reveal">
+        <div class="container">
+          <h2>Популярные модели Toyota</h2>
+          <p class="section__subtitle">
+            Выберите автомобиль под ваш стиль жизни — от города до путешествий.
+          </p>
+
+          <div class="models">
+            <article class="model-card">
+              <div class="model-card__image model-card__image--camry"></div>
+              <div class="model-card__content">
+                <h3>Camry</h3>
+                <p>Седан с премиальным уровнем комфорта и мягкой динамикой.</p>
+                <span>от 3 100 000 ₽</span>
+              </div>
+            </article>
+            <article class="model-card">
+              <div class="model-card__image model-card__image--rav4"></div>
+              <div class="model-card__content">
+                <h3>RAV4</h3>
+                <p>
+                  Городской кроссовер с уверенным характером и полным приводом.
+                </p>
+                <span>от 3 500 000 ₽</span>
+              </div>
+            </article>
+            <article class="model-card">
+              <div class="model-card__image model-card__image--landcruiser"></div>
+              <div class="model-card__content">
+                <h3>Land Cruiser</h3>
+                <p>
+                  Легендарный внедорожник для любых маршрутов и задач бизнеса.
+                </p>
+                <span>от 7 900 000 ₽</span>
+              </div>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <section id="advantages" class="section section--alt reveal">
+        <div class="container advantages">
+          <div class="advantage-card">
+            <h3>Интеллектуальная безопасность</h3>
+            <p>Toyota Safety Sense помогает защитить водителя и пассажиров.</p>
+          </div>
+          <div class="advantage-card">
+            <h3>Гибридные технологии</h3>
+            <p>
+              Экономичность и снижение выбросов без потери производительности.
+            </p>
+          </div>
+          <div class="advantage-card">
+            <h3>Надежность Toyota</h3>
+            <p>Проверенное качество и высокая остаточная стоимость автомобиля.</p>
+          </div>
+        </div>
+      </section>
+
+      <section id="offer" class="section reveal">
+        <div class="container offer">
+          <div>
+            <h2>Специальное предложение месяца</h2>
+            <p>
+              Получите выгоду до <strong>450 000 ₽</strong> при покупке
+              автомобилей Toyota по программе trade-in и кредитованию.
+            </p>
+          </div>
+          <form class="offer__form">
+            <label>
+              Имя
+              <input type="text" placeholder="Ваше имя" required />
+            </label>
+            <label>
+              Телефон
+              <input type="tel" placeholder="+7 (___) ___-__-__" required />
+            </label>
+            <button type="submit" class="btn">Получить предложение</button>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <div class="modal" id="videoModal" aria-hidden="true">
+      <div class="modal__backdrop" id="closeModal"></div>
+      <div class="modal__content">
+        <button class="modal__close" id="closeIcon" aria-label="Закрыть">
+          ×
+        </button>
+        <h3>Toyota Motion Preview</h3>
+        <p>
+          Представьте динамичный видеоролик о Toyota. Здесь можно встроить
+          рекламный клип YouTube/Vimeo.
+        </p>
+      </div>
+    </div>
+
+    <script src="./script.js"></script>
+  </body>
+</html>
